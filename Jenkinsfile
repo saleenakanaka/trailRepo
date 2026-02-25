@@ -1,7 +1,7 @@
 pipeline {
     agent any // Tells Jenkins to allocate any available agent (executor and workspace)
     tools {
-        maven "M38"
+        maven "M39"
     }
     stages {
         stage('Build') {
